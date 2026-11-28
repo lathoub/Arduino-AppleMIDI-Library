@@ -6,8 +6,8 @@
 #define SerialMon Serial
 #include <AppleMIDI.h>
 
-char ssid[] = "Het internet ga weer nie"; //  your network SSID (name)
-char pass[] = "MEEN_con2door@nusm";    // your network password (use for WPA, or use as key for WEP)
+char ssid[] = "***"; //  your network SSID (name)
+char pass[] = "**";    // your network password (use for WPA, or use as key for WEP)
 
 unsigned long t0 = millis();
 int8_t isConnected = 0;
