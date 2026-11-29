@@ -37,16 +37,16 @@ protected:
 #ifdef DEBUG
         for (size_t i = 0; i < buffer.size(); i++) 
         {
-            SerialMon.print("  ");
-            SerialMon.print(i);
-            SerialMon.print(i < 10 ? "  " : " ");
+            AM_DBG("  ");
+            AM_DBG(i);
+            AM_DBG(" ");
         }
         for (size_t i = 0; i < buffer.size(); i++) 
         {
-            SerialMon.print("0x");
-            SerialMon.print(buffer[i] < 16 ? "0" : "");
-            SerialMon.print(buffer[i], HEX);
-            SerialMon.print(" ");
+            AM_DBG("0x");
+            AM_DBG(buffer[i] < 16 ? "0" : "");
+            AM_DBG(buffer[i], HEX);
+            AM_DBG(" ");
         }
 #endif
     }
